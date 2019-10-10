@@ -6,5 +6,5 @@
 Домашние задания
 * [ДЗ [01.10.19]](https://github.com/Chernushev/android_courses/wiki/%D0%94%D0%97-%5B01.10.19%5D)
 * [ДЗ [08.10.19]](https://github.com/Chernushev/android_courses/wiki/%D0%94%D0%97-%5B08.10.19%5D)
-
+* [ДЗ [15.10.19]](https://github.com/Chernushev/android_courses/wiki/%D0%94%D0%97-%5B15.10.19%5D)
 
