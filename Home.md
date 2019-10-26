@@ -10,3 +10,5 @@
 * [ДЗ [15.10.19]](https://github.com/Chernushev/android_courses/wiki/%D0%94%D0%97-%5B15.10.19%5D)
 * [ДЗ [23.10.19]](https://github.com/Chernushev/android_courses/wiki/%D0%94%D0%97-%5B23.10.19%5D)
 
+Дизайн
+[Figma](https://www.figma.com/file/slXAwljPKV1wfhwjbCmiLV/Android-Courses?node-id=0%3A1)
